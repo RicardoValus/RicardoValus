@@ -10,7 +10,7 @@ ricardo@turvo:~$ whoami
 > Desenvolvedor Angular & Ionic · Web e Mobile
 > Pleno @ ChatSeguro
 > Angular · Ionic · TypeScript · PHP
-> Turvo · Guarapuava · Pitanga · Paraná · Brasil
+> Turvo, Paraná, Brasil
 ```
 
 <div align="center">
@@ -31,7 +31,7 @@ Crio interfaces web e apps móveis com **Angular** e **Ionic/Capacitor**, da tel
 - 2+ anos com **Angular/TypeScript**, hoje como Pleno
 - Pós-graduação em Desenvolvimento Web com ênfase em Angular (**540h**, FETES) · bacharel em ADS (UniGuairacá)
 - Mobile com **Ionic + Capacitor** · back-end em **PHP** (Laminas/Apigility, Mezzio) quando o front precisa de API própria
-- Base em **Turvo/PR** · atendo Guarapuava, Pitanga, Paraná e o Brasil
+- Base em **Turvo/PR**, na região de Guarapuava e Pitanga
 - Sempre com projetos pessoais rodando em paralelo (abaixo e no [portfólio](https://ricardomedlovalus.com.br/))
 
 <br>
