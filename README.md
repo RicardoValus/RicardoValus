@@ -26,7 +26,7 @@ ricardo@turvo:~$ whoami
 
 ### Sobre
 
-Crio interfaces web e apps móveis com **Angular** e **Ionic/Capacitor**, da tela à integração com APIs e recursos nativos. No **ChatSeguro** (Dallo Sistemas) trabalho no produto de comunicação corporativa com chat, chamadas e ServiceDesk. Antes passei pela ACT Tecnologia (servidores, redes e infra) — isso ajuda a enxergar o sistema do banco até a tela.
+Crio interfaces web e apps móveis com **Angular** e **Ionic/Capacitor**, da tela à integração com APIs e recursos nativos. No **ChatSeguro** (Dallo Sistemas) trabalho no produto de comunicação corporativa com chat, chamadas e ServiceDesk. Antes passei pela ACT Tecnologia (servidores, redes e infra). Isso ajuda a enxergar o sistema do banco até a tela.
 
 - 2+ anos com **Angular/TypeScript**, hoje como Pleno
 - Pós-graduação em Desenvolvimento Web com ênfase em Angular (**540h**, FETES) · bacharel em ADS (UniGuairacá)
@@ -38,7 +38,7 @@ Crio interfaces web e apps móveis com **Angular** e **Ionic/Capacitor**, da tel
 
 ### Experiência: ChatSeguro (Pleno)
 
-Produto da Dallo Sistemas para comunicação corporativa em desktop, web e celular — chat, chamadas e ServiceDesk, com auditoria e conformidade com a LGPD. Nessa squad ajudei a entregar:
+Produto da Dallo Sistemas para comunicação corporativa em desktop, web e celular: chat, chamadas e ServiceDesk, com auditoria e conformidade com a LGPD. Nessa squad ajudei a entregar:
 
 - Chamadas de áudio e vídeo 1:1 e em grupo, com escolha da tela compartilhada
 - Tela inicial com resumo de atividades, sessões ativas e agenda de tarefas
