@@ -31,7 +31,7 @@ Crio interfaces web e apps móveis com **Angular** e **Ionic/Capacitor**, da tel
 - 2+ anos com **Angular/TypeScript**, hoje como Pleno
 - Pós-graduação em Desenvolvimento Web com ênfase em Angular (**540h**, FETES) · bacharel em ADS (UniGuairacá)
 - Mobile com **Ionic + Capacitor** · back-end em **PHP** (Laminas/Apigility, Mezzio) quando o front precisa de API própria
-- Base em **Turvo/PR** · atendo Guarapuava, Pitanga, Paraná e o Brasil · CLT, PJ, autônomo ou freelance
+- Base em **Turvo/PR** · atendo Guarapuava, Pitanga, Paraná e o Brasil
 - Sempre com projetos pessoais rodando em paralelo (abaixo e no [portfólio](https://ricardomedlovalus.com.br/))
 
 <br>
@@ -122,6 +122,6 @@ Mais no site: [ricardomedlovalus.com.br](https://ricardomedlovalus.com.br/)
 
 <div align="center">
 
-[ricardomedlovalus.com.br](https://ricardomedlovalus.com.br/) · aberto a CLT, PJ, autônomo e freelance
+[ricardomedlovalus.com.br](https://ricardomedlovalus.com.br/)
 
 </div>
